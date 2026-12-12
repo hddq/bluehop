@@ -18,8 +18,8 @@ BlueHop automates that handoff over your local Wi-Fi network:
 
 | Platform | Status |
 | --- | --- |
-| Android | Supported (Android 17 / SDK 37+) |
-| Linux | Supported (BlueZ over D-Bus, `linux/` CLI & host daemon) |
+| Android | Supported (Android 17+) |
+| Linux | Supported (BlueZ) |
 | Windows / macOS / iOS / others | Pull requests welcome! |
 
 If you'd like to add support for another platform (Windows, macOS, iOS, etc.), feel free to open a pull request — the [wire protocol](protocol/README.md) is simple HTTP/JSON + ECDH/HKDF + HMAC-SHA256 over mDNS.
@@ -28,13 +28,31 @@ If you'd like to add support for another platform (Windows, macOS, iOS, etc.), f
 
 BlueHop requires **Android 17 (SDK 37) or newer**. Android 17 is the first version of Android that lets regular apps connect and disconnect your paired Bluetooth devices on your behalf, which wasn't possible on older versions without root or system-level workarounds.
 
-You can install the Android app from the [F-Droid repository](https://fdroid.link/#https://fdroid.hddq.org/repo?fingerprint=A0B4263C095D99C34423F4171D458930CD4167C154A79D38DFC9F6EC0925A595) or download the APK from [GitHub Releases](https://github.com/hddq/bluehop/releases).
+#### Download
+
+<p align="center">
+  <a href="https://fdroid.link/#https://fdroid.hddq.org/repo?fingerprint=A0B4263C095D99C34423F4171D458930CD4167C154A79D38DFC9F6EC0925A595"><img src="assets/badges/get-it-on-fdroid.png" alt="Get it on F-Droid" height="40"></a>&nbsp;
+  <a href="https://github.com/hddq/bluehop/releases"><img src="assets/badges/get-it-on-github.svg" alt="Get it on GitHub" height="40"></a>&nbsp;
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22org.hddq.bluehop%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fhddq%2Fbluehop%22%2C%22author%22%3A%22hddq%22%2C%22name%22%3A%22BlueHop%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22app-release%5C%5C%5C%5C.apk%5C%22%7D%22%7D"><img src="assets/badges/get-it-on-obtainium.png" alt="Get it on Obtainium" height="40"></a>
+</p>
+
+#### Screenshots
+
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="BlueHop app screenshot 1" width="32%" />
+</p>
 
 ### Linux
 
 BlueHop provides a standalone `bluehop` CLI and host daemon in [`linux/`](linux/) for Linux systems running **BlueZ** (`org.bluez` on the system D-Bus) with local network mDNS access.
 
-Prebuilt static binaries for `linux/amd64` and `linux/arm64` are attached to [GitHub Releases](https://github.com/hddq/bluehop/releases) alongside the Android APK (verified with `SHA256SUMS.txt`), or you can build from source with Go:
+#### Download
+
+<p align="center">
+  <a href="https://github.com/hddq/bluehop/releases"><img src="assets/badges/get-it-on-github.svg" alt="Get it on GitHub" height="40"></a>
+</p>
+
+Prebuilt static binaries for `linux/amd64` and `linux/arm64` are attached to [GitHub Releases](https://github.com/hddq/bluehop/releases) (verified with `SHA256SUMS.txt`), or you can build from source with Go:
 
 ```sh
 cd linux
